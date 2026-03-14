@@ -1,0 +1,7 @@
+embeddings/cc.ru.300.vec
+embeddings/cc.uk.300.vec
+embeddings/fairy_tale.txt
+embeddings/ukr_rus.test.txt
+embeddings/ukr_rus.train.txt
+text_classification/comments.tsv
+text_classification/Train_rev1.csv
